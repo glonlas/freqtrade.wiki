@@ -41,7 +41,7 @@ pip3.6 install hyperopt
 ```
 cp config.json.example config.json
 ```
-Do not forget to put the bot in Dry-run `"dry_run": true,`
+Do not forget to put the bot in Dry-run `"dry_run": true,` otherwise it will start to buy and sell coins.
 For more detail read README.md
 
 
