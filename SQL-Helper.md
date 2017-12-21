@@ -49,13 +49,6 @@ CREATE TABLE trades (
 SELECT * FROM trades;
 ```
 
-# Fix wrong fees in the table
-Once PR#200 will be merged.
-
-```sql
-UPDATE trades SET fee=0.0025 WHERE fee=0.005;
-```
-
 # Fix trade still open after a /forcesell
 
 ```sql
@@ -69,4 +62,12 @@ WHERE id=<trade_ID_to_update>;
 UPDATE trades
 SET is_open=0, close_date='2017-12-20 03:08:45.103418', close_rate=0.19638016, close_profit=0.0496  
 WHERE id=31;
+```
+
+
+# Fix wrong fees in the table
+Once [PR#200](https://github.com/gcarq/freqtrade/pull/200) will be merged.
+
+```sql
+UPDATE trades SET fee=0.0025 WHERE fee=0.005;
 ```
